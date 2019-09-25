@@ -19,3 +19,9 @@ sudo npm install -g --unsafe-perm node-red
 sudo ufw allow 1880
 node-red
 ```
+
+# Usage
+
+https://flows.nodered.org/?num_pages=1
+
+node-red-contrib-ui: {ip}:1880/{end-point} | {ip}:1880/ui
