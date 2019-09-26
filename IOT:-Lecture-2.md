@@ -6,7 +6,7 @@ None
 
 How to Solder
 
-Connecting a temperature sensor to a ESP32.
+Connecting a temperature sensor to an ESP32
 
 Debugging
 
