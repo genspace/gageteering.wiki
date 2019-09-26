@@ -1,6 +1,14 @@
 **Theory**
 
+None
+
 **Praxis**
+
+How to Solder
+
+Connecting a temperature sensor to a ESP32.
+
+Debugging
 
 **Resources**
 
