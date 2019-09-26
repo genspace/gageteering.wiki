@@ -28,9 +28,9 @@ Connect a electrified bug zapper to aluminium foil (some setup excluded). Then t
 
 Connect a light to a battery. 
 
-Power an Arduino Uno through USB
+Power an Arduino Uno through USB.
 
-Connect an MP9809 temperature sensor to an Arduino Uno using the Arduino IDE and look at its readings. Here's a [tutorial](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide)
+Connect an MP9809 temperature sensor to an Arduino Uno using the Arduino IDE and look at its readings. Here's a [tutorial](https://learn.adafruit.com/adafruit-mcp9808-precision-i2c-temperature-sensor-guide).
 
 **Resources**
 
