@@ -46,7 +46,27 @@ https://www.khanacademy.org/science/electrical-engineering/introduction-to-ee/in
 
 http://www.sengpielaudio.com/calculator-ohm.htm#targetText=Ohm's%20law%20equation%20(formula)%3A,force%20(emf%20%3D%20voltage)
 
+## Lecture 2
 
+**Theory**
+
+None
+
+**Praxis**
+
+How to Solder
+
+Connecting a temperature sensor to an ESP32
+
+Debugging
+
+**Resources**
+
+https://www.youtube.com/watch?v=rPGoMbVSUu8
+
+https://www.youtube.com/watch?v=QKbJxytERvg
+
+### Lecture 3
 
 
 
