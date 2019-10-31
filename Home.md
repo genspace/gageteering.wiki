@@ -1,1 +1,19 @@
-Welcome to the gageteering wiki!
+**biomaker**
+
+[https://www.biomaker.org/2019-starter-kit](https://www.biomaker.org/2019-starter-kit)
+
+[https://drive.google.com/drive/folders/0B6uNNXJ2z4CxWjcybmpFOUprRWc](https://drive.google.com/drive/folders/0B6uNNXJ2z4CxWjcybmpFOUprRWc)
+
+**opentrons**
+
+[https://docs.opentrons.com](https://docs.opentrons.com/)
+
+[https://support.opentrons.com/en/articles/1820148-how-to-adjust-the-ot-2-motor-speeds](https://support.opentrons.com/en/articles/1820148-how-to-adjust-the-ot-2-motor-speeds)
+
+[https://support.opentrons.com/en/articles/736734-ot-one-motor-speeds](https://support.opentrons.com/en/articles/736734-ot-one-motor-speeds)
+
+[https://support.opentrons.com/en/articles/736757-adjusting-the-speed-of-the-pipette-plunger](https://support.opentrons.com/en/articles/736757-adjusting-the-speed-of-the-pipette-plunger)
+
+[https://docs.opentrons.com/v2/new_protocol_api.html#protocols-and-instruments](https://docs.opentrons.com/v2/new_protocol_api.html#protocols-and-instruments)
+
+[https://docs.opentrons.com/v1/api.html#robot](https://docs.opentrons.com/v1/api.html#robot)
