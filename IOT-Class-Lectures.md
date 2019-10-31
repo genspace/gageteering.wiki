@@ -68,5 +68,14 @@ https://www.youtube.com/watch?v=QKbJxytERvg
 
 ### Lecture 3
 
+**Theory**
 
+None
 
+**Praxis**
+
+None
+
+**Resources**
+
+None
