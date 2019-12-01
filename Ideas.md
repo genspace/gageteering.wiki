@@ -12,7 +12,7 @@ Lockitron & other smartians clones
 
 Page turner robot
 
-Harry Potter Portrait: https://arxiv.org/abs/1905.08233v1 https://techcrunch.com/2019/05/22/mona-lisa-frown-machine-learning-brings-old-paintings-and-photos-to-life/
+Harry Potter Portrait: https://arxiv.org/abs/1905.08233v1 https://techcrunch.com/2019/05/22/mona-lisa-frown-machine-learning-brings-old-paintings-and-photos-to-life/ https://nvlabs.github.io/few-shot-vid2vid/
 
 **biomaker**
 
