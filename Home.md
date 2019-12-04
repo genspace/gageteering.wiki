@@ -1,1 +1,1 @@
-Hold
+A placeholder for the Gageteering Wiki.
