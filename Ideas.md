@@ -1,18 +1,16 @@
 **general**
 
-thermocycler 
-
-Heat-cool incubator
+Thermocycler 
  
 Hack rfid 
 
 Measuring robot for measuring quantities on a scale 
 
-Lockitron & other smartians clones
+Lockitron clone
 
 Page turner robot
 
-Harry Potter Portrait: https://arxiv.org/abs/1905.08233v1 https://techcrunch.com/2019/05/22/mona-lisa-frown-machine-learning-brings-old-paintings-and-photos-to-life/ https://nvlabs.github.io/few-shot-vid2vid/
+Harry Potter Portraits: https://arxiv.org/abs/1905.08233v1 https://techcrunch.com/2019/05/22/mona-lisa-frown-machine-learning-brings-old-paintings-and-photos-to-life/ https://nvlabs.github.io/few-shot-vid2vid/
 
 **biomaker**
 
