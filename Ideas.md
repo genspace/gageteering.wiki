@@ -1,8 +1,10 @@
 **general**
 
-Thermocycler 
+Fluorimeter
  
-Hack rfid 
+RFID
+
+raspberry camera bay  
 
 Measuring robot for measuring quantities on a scale 
 
