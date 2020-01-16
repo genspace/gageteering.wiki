@@ -1,5 +1,3 @@
-#Set up a server
-
 ## Create VM
 
 You can use the smaller Ubuntu server ($5/month) on Digital Ocean. Login once it has created and you receive the credentials.
@@ -95,3 +93,75 @@ To monitor who is connected use this code:
 ```
 sudo watch -n 1 tail /etc/openvpn/server/openvpn-status.log
 ```
+
+## Installation
+
+### On Ubuntu
+
+```
+# Ubuntu Client (GUI)
+sudo apt install network-manager-openvpn-gnome
+
+# Ubuntu CMD
+sudo apt -y install openvpn
+```
+
+Reboot. In the drop-down, it’s not “VPN”. It’s “Edit Connections…” Anyway, it’s documented somewhere, and kind of self-explanatory. Test with:
+
+```
+ip a
+```
+
+This should display an new device “tun0” or something similar. The address will be in the 10.8.0.0/24 range.
+
+Assuming you’ve gotten the client.ovpn file in a secure manner:
+
+```
+sudo openvpn --config ./client.ovpn &
+```
+
+Note, using openvpn manually like this doesn’t route all traffic through the new "tun0" interface. I.e., if you test with "curl ipinfo.io" you will still see your address as in your physical location. This method is, however, what we need to make all the connected clients visible to one another.
+
+## On Windows 10 Client
+
+Downloaded the "Windows 10 Installer (NSIS)" from [here](https://openvpn.net/community-downloads/). Using the .ovpn config file. The first time you run the OpenVPN GUI, it tells you where to put the .ovpn file. (I believe it's c:\Users\username\OpenVPN\config.)
+
+Once you are on this vpn, you should be able to ping (or nmap) other computers in the lab, which are connected to my raspberry pi.
+
+## On a Raspberry Pi
+
+A Raspberry Pi uses 2 WiFi network interface devices to create a vpn tunnel.
+Disable ipv6.
+
+Set up a Raspberry Pi as a WiFi access point and also a VPN client. This [link](https://gist.github.com/superjamie/ac55b6d2c080582a3e64) uses PIA (a commercial vpn service as the vpn.
+
+The instructions from the link above make a one-network-card raspi vpn client. This does not make a 2-network-card vpn client, dhcp server and wifi access point. Pursue this and this tutorial instead. Or install network-manager, and then craft your own nmcli commands. Nmcli also has an interactive mode. There’s also nmtui, a curses-based ui, but it doesn’t control all the settings.
+
+The instructions create a vpn client which starts *and* connects on boot. This is because there is a “sudo systemctl enable openvpn@client” command. Where “client” is the name which was specified when making a client .ovpn file, using Nyr’s script.
+
+Notes: 
+
+* /etc/openvpn/server/openvpn-status.log takes a little while to list and delist clients.
+
+* [A WiFi Repeater](http://hawksites.newpaltz.edu/myerse/2018/07/11/raspberry-pi-relay/comment-page-1/)
+
+* [Network Manager nmcli nmtui](https://gist.github.com/AugustoCiuffoletti/e9287365d031da9b3003023fdd9e10a3)
+
+```
+# apt: install NetworkManager package
+apt -y install network-manager network-manager-openvpn
+# apt: purge conflicting package
+apt -y purge openresolv dhcpcd5
+```
+
+Use by running:
+
+```
+sudo nmtui
+```
+
+* Add WiFi client and WiFi AP.
+
+* Connect to openvpn the normal way
+
+* Get ovpn file from the Nyr server: `sudo openvpn --config your_ovpnfile.ovpn`
