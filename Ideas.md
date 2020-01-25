@@ -1,13 +1,13 @@
 Here's a pipeline of possible projects:
 
-Camera Bay
+* Camera Bay
 
-Bioreactor
+* Bioreactor
 
-Fluorimeter
+* Fluorimeter
 
-Pick and Place Machine
+* Pick and Place Machine
 
-Measuring Robot
+* Measuring Robot
 
-Biomaker: No specific projects per se, but the kit is in the lab waiting to be used. Here are some links: [1](https://www.biomaker.org/2019-starter-kit) [2](https://drive.google.com/drive/folders/0B6uNNXJ2z4CxWjcybmpFOUprRWc)
+* Biomaker: No specific projects per se, but the kit is in the lab waiting to be used. Here are some links: [1](https://www.biomaker.org/2019-starter-kit) [2](https://drive.google.com/drive/folders/0B6uNNXJ2z4CxWjcybmpFOUprRWc)
