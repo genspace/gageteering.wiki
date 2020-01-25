@@ -1,11 +1,7 @@
-Questions:
+Intro
 
-Could the robot theoretically use ROS?
+Objectives
 
-What command line tools does it have access to?
+Completed Projects
 
-What additional Python tools?
-
-User access levels?
-
-Playing sound?
+Future Projects
