@@ -1,8 +1,8 @@
 Genspace's Gageteering community project began just under a year ago as an offshoot of the Introduction To IOT class taught by Waldermar Matsuka. Its mandate was twofold:
 
-* Provide support for members or other community projects needing hardware and/or software in their life science work.
+* Provide support for other community projects or Genspace members needing hardware support.
 
-* Act as a space for learning about hardware and software through theory and praxis through personal projects.
+* Act as a conduit for working on hardware projects through theory and praxis through personal projects.
 
 Since its inception a number of initiatives have taken advantage of the resources on hand. 
 
