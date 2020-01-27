@@ -1,7 +1,5 @@
 Here's a pipeline of possible projects:
 
-$https://latex.codecogs.com/png.latex?y=\frac{4}{5}+\frac{5}{4}$
-
 * Camera Bay
 
 * Bioreactor
