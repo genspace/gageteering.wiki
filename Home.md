@@ -10,9 +10,9 @@ OpenPlant and Gageteering have a close relationship due to the former's heavy ha
 
 Gageteering is also providing support to a member working on directed evolution of bacteria for eating plastic. Each experiment is carried out in the Opentrons robot which continually takes images, and stores them in the cloud for further analysis. 
 
-Help has also been lent to the Optogenetics project. [WALDO To FLESH OUT]
+Help has also been lent to the Optogenetics project. [WALDO TO FLESH OUT]
 
-The Opentrons robot is also the platform for a personal project involving pneumatic pumps. [WALDO To FLESH OUT]
+The Opentrons robot is also the platform for a personal project involving pneumatic pumps. [WALDO TO FLESH OUT]
 
 Other personal Gageteering projects not directly tied to the life sciences include a device that can text you whether or not a current drawing apparatus is on/off, and a GPS tracker for personal items. 
 
