@@ -8,11 +8,7 @@ One of Gageteering's successful initiatives implemented a VPN and an internal Wi
 
 OpenPlant and Gageteering have a close relationship due to the former's heavy hardware needs in building and maintaining a plant incubator. Additional support came in the form of extending the incubator's functionality to store sensor and plant image data to facilitate further analysis. This currently takes the form of computer vision to segment and analyze the images to determine plant health and size. 
 
-Gageteering is also providing support to a member working on directed evolution of bacteria for eating plastic. Each experiment is carried out in the Opentrons robot which continually takes images, and stores them in the cloud for further analysis. 
-
-Help has also been lent to the Optogenetics project. [WALDO TO FLESH OUT]
-
-The Opentrons robot is also the platform for a personal project involving pneumatic pumps. [WALDO TO FLESH OUT]
+Gageteering is also providing support to a member working on directed evolution of bacteria for eating plastic. Each experiment is carried out in the Opentrons robot which continually takes images, and stores them in the cloud for further analysis. Help has also been lent to the Optogenetics project to build out the hardware for their work.
 
 Other personal Gageteering projects not directly tied to the life sciences include a device that can text you whether or not a current drawing apparatus is on/off, and a GPS tracker for personal items. 
 
