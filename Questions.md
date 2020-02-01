@@ -1,4 +1,4 @@
-Could the robot theoretically use ROS?
+Best practices for continually running script? Cron?
 
 What command line tools does it have access to?
 
