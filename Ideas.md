@@ -17,3 +17,5 @@ Here's a pipeline of possible projects:
 * acoustic levitator
 
 * [eeg instructables](https://www.instructables.com/id/DIY-EEG-and-ECG-Circuit/)
+
+* [open cat](https://www.hackster.io/RzLi/petoi-nybble-944867)
