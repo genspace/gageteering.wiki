@@ -7,3 +7,5 @@ What additional Python tools?
 User access levels?
 
 Playing sound?
+
+Cell network connection?
