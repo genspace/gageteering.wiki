@@ -20,4 +20,4 @@ Here's a pipeline of possible projects:
 
 * [open cat](https://www.hackster.io/RzLi/petoi-nybble-944867)
 
-* Auto Stir plate
+* Auto Stir magnetic plate
