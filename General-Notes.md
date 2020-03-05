@@ -1,1 +1,0 @@
-wmtui on the Pi. The wifi client connection is set so that it only uses the non-usb network device. Then, in nmtui, you can "activate" specific connections.
