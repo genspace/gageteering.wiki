@@ -11,3 +11,5 @@ Possible projects:
 * Measuring Robot
 
 * Auto Stir Magnetic Plate
+
+* Pick and Place with [Gripper](https://www.programmableair.com/jamming-gripper-tutorial)
