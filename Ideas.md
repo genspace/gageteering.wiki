@@ -13,3 +13,9 @@ Possible projects:
 * Auto Stir Magnetic Plate
 
 * Pick and Place with [Gripper](https://www.programmableair.com/jamming-gripper-tutorial)
+
+* Acoustic levitator
+
+* https://www.hackster.io/RzLi/petoi-nybble-944867
+
+* https://www.instructables.com/id/DIY-EEG-and-ECG-Circuit/
