@@ -1,6 +1,6 @@
 Possible projects:
 
-* [Biomaker](https://www.biomaker.org/2019-starter-kit)
+* [Biomaker](https://www.biomaker.org/index)
 
 * Bioreactor
 
